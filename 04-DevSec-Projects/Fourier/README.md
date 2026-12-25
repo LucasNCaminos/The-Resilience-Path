@@ -1,6 +1,9 @@
 
 # Professional Writeup: Security Integration within ERP Ecosystems (Fourier)
 
+> **Status, December 2026.** This is a personal account of work or study, not proof of a result. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#oficio)
+
+
 ## Phase I: The Architect of Solutions – Bridging Business Needs and Technical Reality
 
 Working at **Fourier** has provided me with a unique perspective on the intersection of business logic and system integrity. My daily reality revolves around **TOTVS Protheus**, an ERP system that essentially functions as the central nervous system for our clients. In this environment, my role isn't just about "coding" or "configuring"; it's about active listening and translation.

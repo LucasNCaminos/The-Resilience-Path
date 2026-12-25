@@ -1,5 +1,8 @@
 # Training Write-up: ISC2 - Certified in Cybersecurity (CC)
 
+> **Status, December 2026.** These are course notes. The official exam has not been taken. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#cursos)
+
+
 ## Phase I: Foundational Security Domains & Applied Knowledge
 
 This phase documents the technical and strategic mastery of the five core domains of the ISC2 CC curriculum. My approach was to treat each domain not as a theoretical requirement, but as a functional toolset to be applied in my current professional environment at **Fourier** and in my personal labs.

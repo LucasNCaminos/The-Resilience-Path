@@ -1,5 +1,8 @@
 # Training Write-up: CompTIA Network+ (The Vendor-Neutral Infrastructure Blueprint)
 
+> **Status, December 2026.** These are course notes. The official exam has not been taken. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#cursos)
+
+
 ## Phase I: Technical Deep Dive & Applied Mastery
 
 The **CompTIA Network+** training served as the foundational "DNA" of my technical profile. While many approach networking as a theoretical hurdle, I treated it as the structural map of the battlefield. My study methodology focused on the transition from the **theoretical abstraction of the OSI Model** to the **physical and logical reality of high-availability corporate networks.** Below are the key technical domains where I have implemented rigorous practice and lab-based validation.

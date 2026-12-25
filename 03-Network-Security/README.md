@@ -1,5 +1,8 @@
 # Network Security & Infrastructure
 
+> **Status, December 2026.** This is the original April 2026 text. Each file it links to says which evidence it has today; read figures and results as unverified until then. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/)
+
+
 Documentation of network architecture design, implementation of security protocols, and traffic analysis. This section demonstrates the ability to secure the "pipes" of an organization, ensuring data integrity and confidentiality at the transport level.
 
 ---

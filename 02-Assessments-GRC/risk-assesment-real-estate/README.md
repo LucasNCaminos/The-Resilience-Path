@@ -1,5 +1,8 @@
 # Cybersecurity Assessment & Infrastructure Hardening: SME Case Study
 
+> **Status, December 2026.** The write-up is here; the original logs, captures or files are not. Until the work is repeated with evidence, please read its figures and results as unverified. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#inmobiliaria)
+
+
 ## Phase 1. Problem Definition & Environmental Context
 
 ### Objective

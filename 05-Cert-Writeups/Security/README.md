@@ -1,5 +1,8 @@
 # Training Write-up: CompTIA Security+ (The Tactical Defense Core)
 
+> **Status, December 2026.** These are course notes. The official exam has not been taken. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#cursos)
+
+
 ## Phase I: Applied Security Operations & Technical Mastery
 
 The **CompTIA Security+** training provided the tactical methodology needed to secure enterprise environments. My approach was to move beyond theory and implement these concepts in controlled lab environments and real-world scenarios, specifically focusing on **Threat Mitigation**, **Identity Management**, and **Cryptographic Implementation**.

@@ -1,5 +1,8 @@
 # Network Infrastructure Hardening: Cisco Secure Architecture & Access Control
 
+> **Status, December 2026.** The write-up is here; the original logs, captures or files are not. Until the work is repeated with evidence, please read its figures and results as unverified. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#cisco)
+
+
 ## I. Problem Definition & Environmental Context
 
 ### Objective
@@ -201,7 +204,7 @@ The strategic value of a hardened network infrastructure directly affects the or
 ### 4.4 Conclusion of Strategic Assessment
 The baseline insecure state of the network represented a "Tier 1" maturity level, characterized by high volatility and an infinite attack surface. Through this architectural restructuring, the organization has achieved a **Tier 3 (Repeated)** maturity level for Network Security. The infrastructure is no longer a passive conduit for data but an active, defensive component that enforces governance and protects the enterprise's most critical digital assets.
 
-Perfecto, cerramos este laboratorio de **Network Administration/Security** con la **Fase 5**. Esta sección es la que demuestra que no solo sabes configurar un equipo, sino que sabes diseñar una estrategia de mantenimiento y mejora continua.
+> *Editor's note, December 2026: a leftover line from an AI assistant was here.*
 
 ---
 

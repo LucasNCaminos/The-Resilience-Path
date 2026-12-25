@@ -1,5 +1,8 @@
 # Blue Team Operations & Incident Response
 
+> **Status, December 2026.** This is the original April 2026 text. Each file it links to says which evidence it has today; read figures and results as unverified until then. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/)
+
+
 This section focuses on the detection, analysis, and containment of security threats. It showcases my ability to utilize SIEM tools and telemetry to identify indicators of compromise (IoCs).
 
 ---
@@ -11,7 +14,7 @@ This section focuses on the detection, analysis, and containment of security thr
 * **Focus:** Log analysis (Splunk/Wazuh), traffic inspection (Wireshark), and endpoint monitoring.
 * **Status:** Work In Progress (WIP) - Documenting scripts and tactical investigative methodologies.
 
-#### [Offensive-Defensive Labs (OWASP Top 10)](./owasp-top-10)
+#### [Offensive-Defensive Labs (OWASP Top 10)](./owasp-10-vulnerabilities)
 * **Focus:** Identification and documentation of vulnerabilities such as SQL Injection, XSS, and Broken Access Control in controlled environments.
 * **Remediation:** Implementation of technical remediation measures and secure coding practices to mitigate identified risks.
 

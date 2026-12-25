@@ -1,5 +1,8 @@
 # ConfiarAi: AI-Powered Anti-Phishing & Fraud Detection for Vulnerable Demographics
 
+> **Status, December 2026.** The write-up is here; the original logs, captures or files are not. Until the work is repeated with evidence, please read its figures and results as unverified. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#confiaria)
+
+
 ## Phase 1. Problem Definition & Environmental Context
 
 ### Objective

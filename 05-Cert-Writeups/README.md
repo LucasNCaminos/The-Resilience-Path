@@ -1,5 +1,8 @@
 # Certifications & Continuous Training
 
+> **Status, December 2026.** This is a personal account of work or study, not proof of a result. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#cursos)
+
+
 Technical documentation and summaries of the core concepts mastered through professional certifications. This section serves as a theoretical and practical evidence of my commitment to continuous learning in the cybersecurity domain.
 
 ---

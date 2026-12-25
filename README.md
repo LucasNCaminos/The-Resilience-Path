@@ -1,5 +1,13 @@
 # The Resilience Path 
-## Lucas Nahuel Caminos | Cybersecurity Analyst & Software Engineering Student
+## Lucas Nahuel Caminos
+
+**Portfolio: https://lucasncaminos.github.io/The-Resilience-Path/**
+
+Advanced Computer Engineering student (Universidad Blas Pascal, Argentina) with experience in development and integration of business systems. Looking for a first position as a **SOC analyst**. English C1 (Cambridge FCE). [Current CV, in Spanish](./Lucas_Caminos_CV.pdf).
+
+The site is a small simulated company: attack it, defend it, and then [audit my earlier work](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/). Each file shows which evidence exists, what is missing and how it will be closed.
+
+The text below is the original April 2026 introduction. It lists the areas covered, not certified experience.
 
 This repository serves as a comprehensive technical portfolio documenting my expertise in defensive cybersecurity, risk management, and security engineering. It integrates my background as a software developer with specialized training in SOC operations and infrastructure security.
 

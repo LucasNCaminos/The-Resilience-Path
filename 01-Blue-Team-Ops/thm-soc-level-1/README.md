@@ -1,5 +1,8 @@
 # SOC Level 1: Practical Laboratory (TryHackMe Path)
 
+> **Status, December 2026.** This is a plan. The notes will be added as each lab is done, starting in 2027. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#soc)
+
+
 ## Status: Work In Progress (WIP)
 > **Note:** This repository is currently being updated as I progress through the **SOC Level 1 Learning Path**. Here, I document the practical application of the concepts learned.
 

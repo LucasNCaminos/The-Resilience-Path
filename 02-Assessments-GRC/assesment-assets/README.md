@@ -1,5 +1,8 @@
 # GRC Frameworks & Certified Academic Deliverables
 
+> **Status, December 2026.** The original documents are here and can be opened. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/#diplomatura)
+
+
 ## Overview
 This folder serves as a centralized repository for technical documentation, strategic plans, and risk assessment models developed throughout my **Cybersecurity Specialization/Diploma**. 
 

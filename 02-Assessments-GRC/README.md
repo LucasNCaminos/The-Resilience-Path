@@ -1,10 +1,13 @@
 # Governance, Risk, and Compliance (GRC) & Security Assessments
 
+> **Status, December 2026.** This is the original April 2026 text. Each file it links to says which evidence it has today; read figures and results as unverified until then. [See it in the portfolio (Spanish)](https://lucasncaminos.github.io/The-Resilience-Path/expedientes/)
+
+
 This folder documents my expertise in auditing security maturity, designing risk management frameworks, and ensuring regulatory alignment across different sectors.
 
 ---
 
-### [Real Estate Strategic Assessment](./risk-assessment-real-estate)
+### [Real Estate Strategic Assessment](./risk-assesment-real-estate)
 **Case Study: Post-Incident Hardening & Security Awareness**
 
 * **Scenario:** Comprehensive security overhaul of an SME following a financial breach due to social engineering.
@@ -13,7 +16,7 @@ This folder documents my expertise in auditing security maturity, designing risk
 
 ---
 
-### [Certified Assessment Assets](./assessment-assets)
+### [Certified Assessment Assets](./assesment-assets)
 **Strategic Documentation & Compliance Models**
 
 This repository contains a collection of professional-grade assessments and strategic plans developed during my specialization. It includes:
