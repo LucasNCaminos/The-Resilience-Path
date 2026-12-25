@@ -36,7 +36,7 @@ Below you will find the direct links to the projects and assessments developed i
 * **[Ransomware Simulation](./01-Blue-Team-Ops/ransomware-simulation):** Incident response and containment logic.
 
 #### [02-Assessments-GRC](./02-Assessments-GRC)
-* **[Real Estate Security Assessment](./02-Assessments-GRC/risk-assesment-real-estate):** A real-world case study on infrastructure hardening and human-centric security.
+* **[Real Estate Security Assessment](./02-Assessments-GRC/risk-assesment-real-estate):** A case study on infrastructure hardening and human-centric security.
 * **[Certified Academic Assets](./02-Assessments-GRC/assesment-assets):** Strategic plans (NIST CSF), risk models (McCumber), and regulatory compliance studies.
 
 #### [03-Network-Security](./03-Network-Security)
